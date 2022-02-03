@@ -14,7 +14,7 @@
 * Everyone is available at 6:00pm on Tues, Wed and Thur 
 * Decide TA for group - Ridham Shah (shahrr@myumanitoba.ca)
 * Total project Ideas:
-1. E-book-hub
+    1. E-book-hub
 * User sign up/log in
 Create a library for their e-books
 Search for e-books (Collection of all books)
