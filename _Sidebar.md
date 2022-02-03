@@ -1,2 +1,2 @@
 * [Home](https://github.com/Patelzil/E-Book-Hub/wiki) 
-* [Project Proposal]()
+* [Project Proposal](https://github.com/Patelzil/E-Book-Hub/wiki/Project-Proposal)
