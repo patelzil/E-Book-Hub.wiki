@@ -11,3 +11,10 @@ E-book Hub will be a web application that develops an interest to its users towa
 To encourage our platform's use, a web application will be providing an option to create/join book clubs. Users will be able to customize their profile in the form of their bio description and upload a profile picture. The user profile will also show how many books they have purchased, the number of books rented, a list of clubs they have created, and the number of clubs they have joined. The user will then have an opportunity to explore the interest of reading to different people by entering the various types of book clubs where one of the users has posted one book. Users in that club will have an opportunity to discuss the core part of the book.
 
 With the potential growth of adding new ebooks and features, Ebook provides a helpful tool for reading books. In the future, Ebook Hub will be expanded with an additional part for the disabled user by converting text to speech feature. Adding more historical books converting from Ebook to Ebook Hub will help save dying printed books and help save the historical knowledge.
+
+### Core Features: 
+
+### Technique/Framework:
+
+### User stories (Core Features):
+
