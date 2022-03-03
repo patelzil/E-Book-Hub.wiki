@@ -3,7 +3,7 @@
 This is the API overview and models.
 
 
-  ![](./images/Layer_interaction_Diagram.png)
+  ![](https://github.com/Patelzil/E-Book-Hub/blob/developer/Documentation/images/Layer_interaction_Diagram.png)
   
   
 # Architectural Diagram
