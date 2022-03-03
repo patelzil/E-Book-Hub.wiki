@@ -3,7 +3,7 @@
 This is the API overview and models.
 
 
-  ![](https://github.com/Patelzil/E-Book-Hub/blob/developer/Documentation/images/Layer_interaction_Diagram.png)
+  ![](https://github.com/Patelzil/E-Book-Hub/blob/main/Documentation/images/Layer_interaction_Diagram.png)
   
   
 # Architectural Diagram
@@ -11,7 +11,7 @@ This is the API overview and models.
 
 
 - ### User Story: As a new user, I should be able to register by creating a username and a password so that the system can remember me and my data.
-  <img src="./images/user_signup_diagram.png" alt="drawing" width="100%"/>
+  <img src="https://github.com/Patelzil/E-Book-Hub/blob/main/Documentation/images/user_signup_diagram.png"/>
 
 
 - ### User Story: As a registered user, I should be able to log in with my credentials every time so that I can access the information specific to me.
