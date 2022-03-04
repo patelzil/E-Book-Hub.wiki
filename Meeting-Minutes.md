@@ -254,12 +254,34 @@
 ### Agenda: 
 * Discuss all of the work with our TA Ridham that we have been done so far.
 * Ask for suggestions or anything else that needs to be done before sprint 2.
-* Show our automation on Build and Test code before pushing to developer branch. 
+* Show our automation on Build and Test code before pushing to the developer branch. 
 
 ### Discussion:
-* Discussed about the features that we have implemented so far with TA Ridham and He asked to little bit more for book homepage.
-* Discussed about the number of features was enough for sprint 2.
+* Discussed the features that we have implemented so far with TA Ridham and He asked for a little bit more for the book homepage.
+* Discussed the number of features was enough for sprint 2.
 
 ### Outcomes:
-* Got some changes in implementation of code and added extra sub feature for book page as said by TA Ridham.
+* Got some changes in the implementation of code and added extra sub-feature for book page as said by TA Ridham.
+
+## March 03 at 6:00 PM (Team Meeting with TA)
+
+### Length of Meeting
+* 1hr and 10 min
+
+### Attendance
+* Zeel
+* Rutu
+* Zil
+* Parth
+
+### Agenda: 
+* Discuss the book homepage feature and do changes.
+* Fix issue in developer branch, Duplicate files name.
+
+### Discussion:
+* Discussed the features that we have implemented so far with TA Ridham and He asked for a little bit more for the book homepage.
+* Discussed the number of features was enough for sprint 2.
+
+### Outcomes:
+* Got some changes in the implementation of code and added extra sub-feature for book page as said by TA Ridham.
 
