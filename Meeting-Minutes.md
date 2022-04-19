@@ -510,3 +510,124 @@
 ### Outcomes:
 
 - Got some changes in implementation of code, libraries and added extra sub features for bookclub and chat room page.
+
+
+## April 7  at 6:00 PM (Team Meeting)
+
+### Length of Meeting
+
+- 1 hrs
+
+### Attendance
+
+- Zeel
+- Rutu
+- Zil
+- Parth
+- Viki
+
+### Agenda:
+
+- Discuss the fixes suggested by the TA Ridham.
+- Discuss whether to go for the extra feature or not.
+- Assigning the Work for the Sprint 4.
+
+### Discussion:
+
+- Discussion on using the socket io for the real-time
+- Adding horizontal view for the browsing of the web page.
+- Added functionality for deleting the book club
+
+### Outcomes:
+
+- Work is divided for Sprint 4.
+- Decided not to go for the extra feature.
+
+
+## March 12 at 6:00 PM (Team Meeting)
+
+### Length of Meeting
+
+- 1.5hr
+
+### Attendance
+
+- Zeel
+- Rutu
+- Zil
+- Parth
+- Viki
+
+### Agenda:
+
+- Load Testing
+- Fix bug in the front end chat feature
+
+### Discussion:
+
+- Setting up the load testing using JMeter or LoadNinja!!
+- Discuss the use of any one of them.
+
+### Outcomes:
+
+- Solved the bug for the chat feature.
+- Decided to use the Jmeter for the loading testing.
+
+
+## March 15 at 6:00 PM (Team Meeting)
+
+### Length of Meeting
+
+- 4hrs
+
+### Attendance
+
+- Zeel
+- Rutu
+- Zil
+- Parth
+- Viki
+
+### Agenda:
+
+- Final Project Presentation and video
+
+### Discussion:
+
+- Wrapping up the project.
+- Finalizing the Documents.
+- Checking on the load testing result.
+
+
+### Outcomes:
+
+- Made PowerPoint presentation and video.
+
+
+## March 15 at 6:00 PM (Team Meeting)
+
+### Length of Meeting
+
+- 1.5hrs
+
+### Attendance
+
+- Zeel
+- Rutu
+- Zil
+- Parth
+- Viki
+
+### Agenda:
+
+- Final Project Deliverable
+
+### Discussion:
+
+- Finalizing the document: Final Project deliverable
+- Show the live presentation among the group member.
+
+
+### Outcomes:
+
+- Finalized Project deliverable.
