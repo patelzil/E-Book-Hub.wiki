@@ -509,7 +509,7 @@
 
 ### Outcomes:
 
-- Got some changes in implementation of code, libraries and added extra sub features for bookclub and chat room page.
+- Got some changes in the implementation of code, and libraries and added extra sub-features for book club and chat room page.
 
 
 ## April 7  at 6:00 PM (Team Meeting)
@@ -544,7 +544,7 @@
 - Decided not to go for the extra feature.
 
 
-## March 12 at 6:00 PM (Team Meeting)
+## April 12 at 6:00 PM (Team Meeting)
 
 ### Length of Meeting
 
@@ -574,7 +574,7 @@
 - Decided to use the Jmeter for the loading testing.
 
 
-## March 15 at 6:00 PM (Team Meeting)
+## April 15 at 6:00 PM (Team Meeting)
 
 ### Length of Meeting
 
@@ -604,7 +604,7 @@
 - Made PowerPoint presentation and video.
 
 
-## March 15 at 6:00 PM (Team Meeting)
+## April 19 at 6:00 PM (Team Meeting)
 
 ### Length of Meeting
 
